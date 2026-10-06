@@ -14,14 +14,14 @@ const href = pdf ?? enlaceWhatsApp(MENSAJE_CATALOGO);
 const pendiente = !pdf && import.meta.env.DEV;
 
 const textos = pdf
-  ? { corto: 'Descargar catálogo PDF', largo: 'DESCARGA EL CATÁLOGO COMPLETO', detalle: 'PDF con todos los productos y detalles' }
+  ? { corto: 'Descargar catálogo PDF', largo: 'DESCARGA EL CATÁLOGO COMPLETO', detalle: 'PDF con todos los productos · 3,7 MB' }
   : { corto: 'Pedir catálogo', largo: 'PIDE EL CATÁLOGO COMPLETO', detalle: 'Te lo enviamos por WhatsApp' };
 ---
 
 <a
   class:list={['catalogo', `catalogo--${variante}`, { pendiente }]}
   href={href}
-  download={pdf ? '' : undefined}
+  download={pdf ? 'Catalogo-Laboratorio-Digital.pdf' : undefined}
   title={pendiente ? 'PDF del catálogo pendiente: por ahora abre WhatsApp' : undefined}
 >
   {

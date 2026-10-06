@@ -30,9 +30,10 @@ export const sitio = {
     { id: 'linkedin', etiqueta: 'in', nombre: 'LinkedIn', url: null as string | null },
   ],
 
-  // Pendiente: PDF del catálogo de merch. Cuando esté, dejarlo en
-  // `public/catalogo-merch.pdf` y poner aquí '/catalogo-merch.pdf'.
-  catalogoPdf: null as string | null,
+  // PDF del catálogo de merch (en public/). Versión comprimida del original
+  // del usuario (../catalogo-laboperu.pdf, 11 MB → 3,7 MB, mismas páginas).
+  // Con null, los botones dicen "Pide el catálogo" y abren WhatsApp.
+  catalogoPdf: '/catalogo-merch.pdf' as string | null,
 };
 
 export type PaginaId = 'inicio' | 'estudio' | 'empresas' | 'marca';
