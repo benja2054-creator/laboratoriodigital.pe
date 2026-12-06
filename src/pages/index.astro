@@ -126,6 +126,11 @@ const empresa = {
         <span class="tarjeta__cta" aria-hidden="true">Crea tu marca <span>→</span></span>
       </li>
     </ul>
+
+    <a class="franja" href="/sorteos">
+      <span class="franja__texto"><b>¿Eres creador o marca?</b> Tu propia página de sorteos, lista para tu comunidad.</span>
+      <span class="franja__cta">Ver cómo funciona <span aria-hidden="true">→</span></span>
+    </a>
   </main>
 </Base>
 
@@ -332,6 +337,41 @@ const empresa = {
     color: #ffffff;
   }
 
+
+  /* Franja hacia /sorteos, debajo de las tarjetas. */
+  .franja {
+    margin-top: clamp(14px, 2vh, 24px);
+    padding: 14px 22px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px 20px;
+    flex-wrap: wrap;
+    background: #05234f;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .franja:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 16px 28px -18px rgba(0, 0, 0, 0.55);
+  }
+  .franja:focus-visible {
+    outline: 3px solid var(--foco);
+    outline-offset: 4px;
+  }
+  .franja b {
+    color: #fab90f;
+    font-weight: 900;
+  }
+  .franja__cta {
+    font-weight: 800;
+    color: #fab90f;
+    white-space: nowrap;
+  }
 
   /* ---------- Tablet y celular ---------- */
   @media (max-width: 1099px) {
