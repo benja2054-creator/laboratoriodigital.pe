@@ -47,7 +47,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 .nav-links .btn{padding:10px 20px;font-size:14px;color:var(--navy-d)}
 
 section,header.hero{scroll-margin-top:64px}
-.burger{display:none;width:44px;height:44px;border-radius:12px;border:1px solid rgba(255,255,255,.25);background:transparent;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.burger{display:none;flex:none;width:46px;height:46px;border-radius:12px;border:1px solid rgba(255,255,255,.25);background:transparent;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px}
 .burger i{display:block;width:20px;height:2px;background:#fff;border-radius:2px;transition:transform .2s,opacity .2s}
 .burger[aria-expanded=true] i:nth-child(1){transform:translateY(7px) rotate(45deg)}
 .burger[aria-expanded=true] i:nth-child(2){opacity:0}
@@ -173,8 +173,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
  .nav-links{margin-left:auto}
  .p-int .head{padding-top:52px}
  .tag{top:14px;right:auto;left:50%;transform:translateX(-50%);white-space:nowrap}
- .logo{font-size:16px;white-space:nowrap}
- .nav-links .btn{padding:9px 16px}
+ .logo{font-size:18px;white-space:nowrap}
+ .nav-links{display:none}
+ .burger{margin-left:auto}
+ nav .wrap{height:72px}
+ .menu{top:72px}
+ .menu a.menu-cta{margin-top:14px;background:var(--gold);color:var(--navy-d);text-align:center;border-radius:999px;font-weight:700;padding:15px}
  .strip .wrap{justify-content:flex-start}
 }
 </style>
@@ -200,6 +204,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <a href="#planes">Planes</a>
   <a href="#faq">Preguntas</a>
   <a href="#contacto">Contacto</a>
+  <a class="menu-cta" href="https://wa.me/51966495267?text=Hola%2C%20quiero%20una%20p%C3%A1gina%20de%20sorteos%20para%20mi%20marca" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
  </div>
 </nav>
 
